@@ -32,6 +32,12 @@ public class ManagerController
         return servicemanager.getById(id);
     }
 
+    @GetMapping("/getbyname/{name}")
+    public Manager getByName(@PathVariable String name)
+    {
+        return servicemanager.getByName(name);
+    }
+
     @DeleteMapping("/deletebyid/{id}")
     public void deletemanager(@PathVariable Long id)
     {
